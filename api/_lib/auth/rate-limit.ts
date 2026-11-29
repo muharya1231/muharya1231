@@ -1,6 +1,6 @@
 import { createHmac } from 'node:crypto';
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { ApiError } from '../errors';
+import { ApiError } from '../errors.js';
 
 const RATE_WINDOW_SECONDS = 15 * 60;
 const MAX_FAILED_ATTEMPTS = 5;

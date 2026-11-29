@@ -1,7 +1,7 @@
 import type { VercelApiHandler } from '@vercel/node';
-import { requireAdmin } from '../../_lib/auth/session';
-import { readEnv } from '../../_lib/env';
-import { apiHandler, sendData } from '../../_lib/http';
+import { requireAdmin } from '../../_lib/auth/session.js';
+import { readEnv } from '../../_lib/env.js';
+import { apiHandler, sendData } from '../../_lib/http.js';
 
 const handler: VercelApiHandler = apiHandler('GET', async (req, res) => {
   const session = requireAdmin(req);

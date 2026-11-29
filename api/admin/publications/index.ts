@@ -1,9 +1,9 @@
 import type { VercelApiHandler } from '@vercel/node';
-import { requireAdmin } from '../../_lib/auth/session';
-import { ApiError } from '../../_lib/errors';
-import { apiHandler, sendData } from '../../_lib/http';
-import { getAdminClient } from '../../_lib/supabase-admin';
-import { parseListQuery } from '../../_lib/validation';
+import { requireAdmin } from '../../_lib/auth/session.js';
+import { ApiError } from '../../_lib/errors.js';
+import { apiHandler, sendData } from '../../_lib/http.js';
+import { getAdminClient } from '../../_lib/supabase-admin.js';
+import { parseListQuery } from '../../_lib/validation.js';
 
 const handler: VercelApiHandler = apiHandler('GET', async (req, res) => {
   requireAdmin(req);

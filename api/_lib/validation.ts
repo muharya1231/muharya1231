@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { ApiError } from './errors';
+import { ApiError } from './errors.js';
 
 export const publicationTypeSchema = z.enum(['work', 'magazine_issue']);
 export const publicationStatusSchema = z.enum(['draft', 'published']);

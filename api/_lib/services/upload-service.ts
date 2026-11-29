@@ -1,11 +1,11 @@
 import { randomUUID } from 'node:crypto';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { Database, PublicationRecord, UploadIntentRecord } from '../database.types';
-import { readEnv } from '../env';
-import { ApiError } from '../errors';
+import { readEnv } from '../env.js';
+import { ApiError } from '../errors.js';
 import type { z } from 'zod';
-import { toSlug, uploadIntentBodySchema } from '../validation';
-import { removeStoredObject, verifyPdfSignature } from './storage-service';
+import { toSlug, uploadIntentBodySchema } from '../validation.js';
+import { removeStoredObject, verifyPdfSignature } from './storage-service.js';
 
 const UPLOAD_TOKEN_TTL_SECONDS = 2 * 60 * 60;
 const UPLOAD_INTENT_TTL_SECONDS = UPLOAD_TOKEN_TTL_SECONDS - 60;

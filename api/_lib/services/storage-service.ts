@@ -1,6 +1,6 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { Database } from '../database.types';
-import { ApiError } from '../errors';
+import { ApiError } from '../errors.js';
 
 const TRUSTED_OBJECT_PATH = /^publications\/[0-9a-f-]{36}\/[0-9a-f-]{36}\.pdf$/;
 

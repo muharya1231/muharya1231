@@ -1,5 +1,5 @@
 import type { VercelRequest } from '@vercel/node';
-import { ApiError } from '../errors';
+import { ApiError } from '../errors.js';
 
 export function assertSameOrigin(req: VercelRequest, expectedOrigin: string): void {
   const origin = req.headers.origin;

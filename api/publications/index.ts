@@ -1,7 +1,7 @@
 import type { VercelApiHandler } from '@vercel/node';
-import { ApiError } from '../_lib/errors';
-import { apiHandler, sendData } from '../_lib/http';
-import { getAdminClient } from '../_lib/supabase-admin';
+import { ApiError } from '../_lib/errors.js';
+import { apiHandler, sendData } from '../_lib/http.js';
+import { getAdminClient } from '../_lib/supabase-admin.js';
 
 const handler: VercelApiHandler = apiHandler('GET', async (_req, res) => {
   const { data, error } = await getAdminClient()

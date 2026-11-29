@@ -1,5 +1,5 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
-import { readEnv } from './env';
+import { readEnv } from './env.js';
 import type { Database } from './database.types';
 
 let client: SupabaseClient<Database> | undefined;

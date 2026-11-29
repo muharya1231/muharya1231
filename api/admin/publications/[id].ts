@@ -1,18 +1,18 @@
 import type { VercelApiHandler } from '@vercel/node';
-import { assertSameOrigin } from '../../_lib/auth/origin-check';
-import { requireAdmin } from '../../_lib/auth/session';
+import { assertSameOrigin } from '../../_lib/auth/origin-check.js';
+import { requireAdmin } from '../../_lib/auth/session.js';
 import type { EditorialStage, PublicationStatus } from '../../_lib/database.types';
-import { readEnv } from '../../_lib/env';
-import { ApiError } from '../../_lib/errors';
-import { apiHandler, logEvent, readJsonBody, requestIdFromResponse, sendData } from '../../_lib/http';
-import { getAdminClient } from '../../_lib/supabase-admin';
+import { readEnv } from '../../_lib/env.js';
+import { ApiError } from '../../_lib/errors.js';
+import { apiHandler, logEvent, readJsonBody, requestIdFromResponse, sendData } from '../../_lib/http.js';
+import { getAdminClient } from '../../_lib/supabase-admin.js';
 import {
   assertTrustedStoragePath,
   deleteAdminPublicationRecord,
   getAdminPublication,
-} from '../../_lib/services/publication-service';
-import { parseBody, parseQueryValue, updatePublicationBodySchema } from '../../_lib/validation';
-import { removeStoredObject } from '../../_lib/services/storage-service';
+} from '../../_lib/services/publication-service.js';
+import { parseBody, parseQueryValue, updatePublicationBodySchema } from '../../_lib/validation.js';
+import { removeStoredObject } from '../../_lib/services/storage-service.js';
 import { z } from 'zod';
 
 const idSchema = z.string().uuid();

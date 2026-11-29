@@ -1,14 +1,14 @@
 import type { VercelApiHandler } from '@vercel/node';
-import { readEnv } from '../../_lib/env';
-import { ApiError } from '../../_lib/errors';
-import { apiHandler, sendData } from '../../_lib/http';
-import { getAdminClient } from '../../_lib/supabase-admin';
+import { readEnv } from '../../_lib/env.js';
+import { ApiError } from '../../_lib/errors.js';
+import { apiHandler, sendData } from '../../_lib/http.js';
+import { getAdminClient } from '../../_lib/supabase-admin.js';
 import {
   assertTrustedStoragePath,
   getPublishedPublication,
-} from '../../_lib/services/publication-service';
-import { isStorageObjectNotFound } from '../../_lib/services/storage-service';
-import { parseQueryValue } from '../../_lib/validation';
+} from '../../_lib/services/publication-service.js';
+import { isStorageObjectNotFound } from '../../_lib/services/storage-service.js';
+import { parseQueryValue } from '../../_lib/validation.js';
 import { z } from 'zod';
 
 const slugSchema = z.string().min(1).max(180).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);

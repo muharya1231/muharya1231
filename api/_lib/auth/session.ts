@@ -1,7 +1,7 @@
 import { createHmac, randomUUID, timingSafeEqual } from 'node:crypto';
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { readEnv } from '../env';
-import { ApiError } from '../errors';
+import { readEnv } from '../env.js';
+import { ApiError } from '../errors.js';
 
 export const SESSION_COOKIE_NAME = 'mm_admin_session';
 export const SESSION_TTL_SECONDS = 8 * 60 * 60;

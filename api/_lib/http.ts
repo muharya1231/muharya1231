@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import type { VercelApiHandler, VercelRequest, VercelResponse } from '@vercel/node';
-import { ApiError, internalError } from './errors';
+import { ApiError, internalError } from './errors.js';
 
 const JSON_BODY_LIMIT_BYTES = 64 * 1024;
 

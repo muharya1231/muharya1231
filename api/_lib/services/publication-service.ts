@@ -1,4 +1,4 @@
-import { ApiError } from '../errors';
+import { ApiError } from '../errors.js';
 import type { Database, PublicationRecord } from '../database.types';
 import type { SupabaseClient } from '@supabase/supabase-js';
 

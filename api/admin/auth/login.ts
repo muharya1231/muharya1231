@@ -1,18 +1,18 @@
 import argon2 from 'argon2';
 import { timingSafeEqual } from 'node:crypto';
 import type { VercelApiHandler } from '@vercel/node';
-import { assertSameOrigin } from '../../_lib/auth/origin-check';
+import { assertSameOrigin } from '../../_lib/auth/origin-check.js';
 import {
   beginLoginAttempt,
   finishLoginAttempt,
   hashLoginIdentifier,
-} from '../../_lib/auth/rate-limit';
-import { createSessionToken, setSessionCookie } from '../../_lib/auth/session';
-import { readEnv } from '../../_lib/env';
-import { ApiError } from '../../_lib/errors';
-import { apiHandler, logEvent, readJsonBody, requestIdFromResponse, sendData } from '../../_lib/http';
-import { getAdminClient } from '../../_lib/supabase-admin';
-import { loginBodySchema, parseBody } from '../../_lib/validation';
+} from '../../_lib/auth/rate-limit.js';
+import { createSessionToken, setSessionCookie } from '../../_lib/auth/session.js';
+import { readEnv } from '../../_lib/env.js';
+import { ApiError } from '../../_lib/errors.js';
+import { apiHandler, logEvent, readJsonBody, requestIdFromResponse, sendData } from '../../_lib/http.js';
+import { getAdminClient } from '../../_lib/supabase-admin.js';
+import { loginBodySchema, parseBody } from '../../_lib/validation.js';
 
 function constantTimeEqual(left: string, right: string): boolean {
   const leftBytes = Buffer.from(left, 'utf8');

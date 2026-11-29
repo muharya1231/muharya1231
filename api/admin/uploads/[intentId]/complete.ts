@@ -1,12 +1,12 @@
 import type { VercelApiHandler } from '@vercel/node';
-import { assertSameOrigin } from '../../../_lib/auth/origin-check';
-import { requireAdmin } from '../../../_lib/auth/session';
-import { readEnv } from '../../../_lib/env';
-import { ApiError } from '../../../_lib/errors';
-import { apiHandler, assertEmptyBody, logEvent, requestIdFromResponse, sendData } from '../../../_lib/http';
-import { getAdminClient } from '../../../_lib/supabase-admin';
-import { completeUploadIntent } from '../../../_lib/services/upload-service';
-import { parseQueryValue } from '../../../_lib/validation';
+import { assertSameOrigin } from '../../../_lib/auth/origin-check.js';
+import { requireAdmin } from '../../../_lib/auth/session.js';
+import { readEnv } from '../../../_lib/env.js';
+import { ApiError } from '../../../_lib/errors.js';
+import { apiHandler, assertEmptyBody, logEvent, requestIdFromResponse, sendData } from '../../../_lib/http.js';
+import { getAdminClient } from '../../../_lib/supabase-admin.js';
+import { completeUploadIntent } from '../../../_lib/services/upload-service.js';
+import { parseQueryValue } from '../../../_lib/validation.js';
 import { z } from 'zod';
 
 const intentIdSchema = z.string().uuid();
